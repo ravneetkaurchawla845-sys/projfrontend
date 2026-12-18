@@ -28,7 +28,7 @@ function App() {
             console.log("Checking existing login...")
 
             const response = await axios.post(
-                "/api/refresh-token",
+                "https://projbackend-1-yuvq.onrender.com/api/refresh-token",
                 {},
                 {
                     withCredentials: true

@@ -8,11 +8,10 @@ function HeaderNav()
 	const navigate = useNavigate()
 	const [sterm,setsterm] = useState()
 	const {udata,setudata}=useContext(dataContext)//{name:"varun",phone:"98764",username:"varun@gmail.com",password:"123",usertype:"user"}
-	console.log("api url=",process.env.REACT_APP_API_URL);
 	async function handlelogout()
 	{
 		try{
-			const response=await axios.post(`${process.env.REACT_APP_API_URL}/api/logout`,
+			const response=await axios.post("https://projbackend-1-yuvq.onrender.com/api/logout",
 				{},{
 				withCredentials:true
 			});

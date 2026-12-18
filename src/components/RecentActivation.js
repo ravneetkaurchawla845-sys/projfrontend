@@ -9,7 +9,7 @@ function RecentActivation () {
         e.preventDefault()
         try 
         {
-            const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/resendactmail?uname=${em}`)
+            const apiresp = await axios.get(`https://projbackend-1-yuvq.onrender.com/api/resendactmail?uname=${em}`)
             if(apiresp.data.success===1)
             {
                 toast.success(apiresp.data.message)

@@ -19,7 +19,7 @@ function ProductDetails() {
     async function fetchproddetails() {
         try {
             const apiresp = await axiosInstance.get(
-                `${process.env.REACT_APP_API_URL}/api/getproddetailsbyid/${prodid}`
+                `https://projbackend-1-yuvq.onrender.com/api/getproddetailsbyid/${prodid}`
             )
 
             console.log("Product API Response:", apiresp.data)
@@ -87,7 +87,7 @@ function ProductDetails() {
 
         try {
             const apiresp = await axiosInstance.post(
-                `${process.env.REACT_APP_API_URL}/api/addtocart`,
+                `https://projbackend-1-yuvq.onrender.com/api/addtocart`,
                 apidata
             )
 
@@ -132,7 +132,7 @@ function ProductDetails() {
 
                         <div className="col-md-4 agileinfo_single_left">
                            
-                            <img id="example" src={pdata?.picname ? `${process.env.REACT_APP_API_URL}/uploads/${pdata.picname}`: "/images/placeholder.png"} 
+                            <img id="example" src={pdata?.picname ? `https://projbackend-1-yuvq.onrender.com/uploads/${pdata.picname}`: "/images/placeholder.png"} 
                               alt={pdata?.prodname || "Product"}
                               className="img-responsive"
                              height="150"

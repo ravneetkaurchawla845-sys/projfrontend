@@ -26,7 +26,7 @@ function ShowSubCategory() {
             }
             // Call API
             const url =
-                `${process.env.REACT_APP_API_URL}/api/getsubcatbycat?catid=${cid}`;
+                `https://projbackend-1-yuvq.onrender.com/api/getsubcatbycat?catid=${cid}`;
             console.log("API URL:", url);
             const resp = await axios.get(url);
             console.log("API RESPONSE:", resp.data);

@@ -11,7 +11,7 @@ function ActivateAccount() {
             setMessage("Activation token is missing");
             return;
         }
-        axios.get(`${process.env.REACT_APP_API_URL}/api/activateaccount`,
+        axios.get("https://projbackend-1-yuvq.onrender.com/api/activateaccount",
         {
         params: {
             acttoken: token

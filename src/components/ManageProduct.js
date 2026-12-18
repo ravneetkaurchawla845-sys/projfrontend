@@ -43,13 +43,13 @@ function ManageProduct() {
             let apiresp
             if(editmode===true)
             {
-                apiresp = await axios.put(`${process.env.REACT_APP_API_URL}/api/updateproduct/${pid}`, formData,{
+                apiresp = await axios.put(`https://projbackend-1-yuvq.onrender.com/api/updateproduct/${pid}`, formData,{
                     withCredentials:true
                 })
             }
             else
             {
-                apiresp = await axios.post(`${process.env.REACT_APP_API_URL}/api/addproduct`, formData,{
+                apiresp = await axios.post(`https://projbackend-1-yuvq.onrender.com/api/addproduct`, formData,{
                     withCredentials:true
                 })
             }
@@ -77,7 +77,7 @@ function ManageProduct() {
     {
         try 
         {
-            const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/getallcat`)
+            const apiresp = await axios.get("https://projbackend-1-yuvq.onrender.com/api/getallcat")
             if(apiresp.data.success===1)
             {
                 setallcatdata(apiresp.data.cdata||[])
@@ -113,7 +113,7 @@ function ManageProduct() {
     try
     {
         const apiresp = await axios.get(
-            `${process.env.REACT_APP_API_URL}/api/getsubcatbycat?catid=${catid}`
+            `https://projbackend-1-yuvq.onrender.com/api/getsubcatbycat?catid=${catid}`
         )
 
         if(apiresp.data.success===1)
@@ -143,7 +143,7 @@ async function fetchallprodbysubcat(subcatid)
         return
     }
     try{
-        const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/getprodsbysubcat?cid=${subcatid}`)
+        const apiresp = await axios.get(`https://projbackend-1-yuvq.onrender.com/api/getprodsbysubcat?cid=${subcatid}`)
         if(apiresp.data.success===1)
         {
             setallpdata(apiresp.data.pdata || [])
@@ -166,7 +166,7 @@ async function fetchallprodbysubcat(subcatid)
         {
             if(choice===true)
             {
-                const apiresp = await axios.delete(`${process.env.REACT_APP_API_URL}/api/delprod/${id}`,{
+                const apiresp = await axios.delete(`https://projbackend-1-yuvq.onrender.com/api/delprod/${id}`,{
                     withCredentials:true
                 })
                 console.log(apiresp.data)

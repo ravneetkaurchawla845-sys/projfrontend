@@ -11,7 +11,7 @@ function SearchUser() {
         e.preventDefault()
         try 
         {
-            const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/getuserbyemail/${em}`)
+            const apiresp = await axios.get(`https://projbackend-1-yuvq.onrender.com/api/getuserbyemail/${em}`)
             if(apiresp.data.success===1)
             {
                 setflag(true)

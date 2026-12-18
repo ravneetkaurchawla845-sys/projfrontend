@@ -15,7 +15,7 @@ function ManageSubCategory() {
     async function fetchallcat() {
         try {
             const apiresp = await axios.get(
-                `${process.env.REACT_APP_API_URL}/api/getallcat`
+                "https://projbackend-1-yuvq.onrender.com/api/getallcat"
             );
             if (apiresp.data.success === 1) {
                 setcatdata(apiresp.data.cdata);
@@ -40,7 +40,7 @@ function ManageSubCategory() {
         }
         try {
             const apiresp = await axios.get(
-                `${process.env.REACT_APP_API_URL}/api/getsubcatbycat?catid=${categoryId}`
+                `https://projbackend-1-yuvq.onrender.com/api/getsubcatbycat?catid=${categoryId}`
             );
             if (apiresp.data.success === 1) {
                 setscdata(apiresp.data.scdata);
@@ -79,7 +79,7 @@ function ManageSubCategory() {
             }
             try {
                 const apiresp = await axios.post(
-                    `${process.env.REACT_APP_API_URL}/api/addsubcategory`,
+                    "https://projbackend-1-yuvq.onrender.com/api/addsubcategory",
                     formData,{
                         withCredentials:true
                     }
@@ -111,7 +111,7 @@ function ManageSubCategory() {
             }
             try {
                 const apiresp = await axios.put(
-                    `${process.env.REACT_APP_API_URL}/api/updatesubcategory`,
+                    "https://projbackend-1-yuvq.onrender.com/api/updatesubcategory",
                     formData,{
                         withCredentials:true
                     }
@@ -140,7 +140,7 @@ function ManageSubCategory() {
             {
                 if(choice===true)
                 {
-                    const apiresp = await axios.delete(`${process.env.REACT_APP_API_URL}/api/deletesubcategory`, {
+                    const apiresp = await axios.delete("https://projbackend-1-yuvq.onrender.com/api/deletesubcategory", {
                         data: { scid: id, picname: picname },
                         withCredentials: true
                     });
@@ -171,7 +171,7 @@ function ManageSubCategory() {
 
     try {
         const apiresp = await axios.delete(
-            `${process.env.REACT_APP_API_URL}/api/deletesubcategory`,
+            "https://projbackend-1-yuvq.onrender.com/api/deletesubcategory",
             {
                 data: {
                     scid: id,

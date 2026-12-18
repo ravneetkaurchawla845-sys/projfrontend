@@ -7,7 +7,7 @@ function ShowProducts() {
     const cid=new URLSearchParams(window.location.search).get("id");
     async function fetchprodsbycat() {
         try {
-            const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/getprodsbysubcat?cid=${cid}`)
+            const apiresp = await axios.get(`https://projbackend-1-yuvq.onrender.com/api/getprodsbysubcat?cid=${cid}`)
             if (apiresp.data.success === 1) 
             {
                 setpdata(apiresp.data.pdata)
@@ -43,8 +43,8 @@ function ShowProducts() {
                                                     <div className="snipcart-item block" >
                                                         <div className="snipcart-thumb">
                                                             <Link to={`/details?pid=${data._id}`}>
-                                                                <img alt="prodimg" height='150' src={`${process.env.REACT_APP_API_URL}/uploads/${data.picname}`}/>
-                                                            <p>{data.prodname}</p>
+                                                                <img alt="prodimg" height='150' src={`https://projbackend-1-yuvq.onrender.com/uploads/${data.picname}`}/>
+                                                                <p>{data.prodname}</p>
                                                             </Link>
                                                         </div>
                                                     </div>

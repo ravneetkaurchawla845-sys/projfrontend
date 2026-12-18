@@ -24,7 +24,7 @@ function ManageCategory() {
             }
             try 
             {
-                const apiresp = await axiosInstance.post(`${process.env.REACT_APP_API_URL}/api/addcategory`, formData);
+                const apiresp = await axiosInstance.post(`https://projbackend-1-yuvq.onrender.com/api/addcategory`, formData);
                 if(apiresp.data.success===1)
                 {
                     toast.success("Category added successfully")
@@ -56,7 +56,7 @@ function ManageCategory() {
             formData.append("cid",catid)
             try 
             {
-                const apiresp = await axiosInstance.put(`${process.env.REACT_APP_API_URL}/api/updatecategory`, formData,
+                const apiresp = await axiosInstance.put(`https://projbackend-1-yuvq.onrender.com/api/updatecategory`, formData,
                  
                 );
                 if(apiresp.data.success===1)
@@ -85,7 +85,7 @@ function ManageCategory() {
     {
         try 
         {
-            const apiresp = await axiosInstance.get(`${process.env.REACT_APP_API_URL}/api/getallcat`)
+            const apiresp = await axiosInstance.get("https://projbackend-1-yuvq.onrender.com/api/getallcat")
             if(apiresp.data.success===1)
             {
                 setallcatdata(apiresp.data.cdata)
@@ -117,7 +117,7 @@ function ManageCategory() {
         {
             if(choice===true)
             {
-                const apiresp = await axiosInstance.delete(`${process.env.REACT_APP_API_URL}/api/delcat/${id}/${picname}`)
+                const apiresp = await axiosInstance.delete(`https://projbackend-1-yuvq.onrender.com/api/delcat/${id}/${picname}`)
                 if(apiresp.data.success===1)
                 {
                     toast.success("Category deleted successfully")

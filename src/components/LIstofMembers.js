@@ -9,7 +9,7 @@ function LIstofMembers() {
     {
         try 
         {
-            const apiresp = await myaxois.get(`${process.env.REACT_APP_API_URL}/api/getallmembers`)
+            const apiresp = await myaxois.get(`https://projbackend-1-yuvq.onrender.com/api/getallmembers`)
             if(apiresp.data.success===1)
             {
                 setuserdata(apiresp.data.udata)
@@ -40,7 +40,7 @@ function LIstofMembers() {
         {
             if(choice===true)
             {
-                const apiresp = await axios.delete(`${process.env.REACT_APP_API_URL}/api/delmember?mid=${uid}`,{
+                const apiresp = await axios.delete(`https://projbackend-1-yuvq.onrender.com/api/delmember?mid=${uid}`,{
                     withCredentials:true
                 });
                 if(apiresp.data.success===1)

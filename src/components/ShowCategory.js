@@ -8,7 +8,7 @@ function ShowCategory() {
     const [allcatdata, setallcatdata] = useState([])
     async function fetchallcat() {
         try {
-            const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/getallcat`)
+            const apiresp = await axios.get("https://projbackend-1-yuvq.onrender.com/api/getallcat")
             if (apiresp.data.success === 1) {
                 setallcatdata(apiresp.data.cdata)
             }

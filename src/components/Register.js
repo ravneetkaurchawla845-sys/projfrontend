@@ -22,7 +22,7 @@ function Register() {
                 console.log("APIData: ", apidata)
                 try 
                 {
-                    const apiresp = await axios.post(`${process.env.REACT_APP_API_URL}/api/register`, apidata)
+                    const apiresp = await axios.post(`https://projbackend-1-yuvq.onrender.com/api/register`, apidata)
                     console.log("API Response:",apiresp.data)
                     if(apiresp.data.success===1)
                     {

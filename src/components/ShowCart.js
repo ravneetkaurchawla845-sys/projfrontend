@@ -12,7 +12,7 @@ function ShowCart() {
     {
         try 
         {
-            const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/getcart?uname=${udata.username}`,{
+            const apiresp = await axios.get(`https://projbackend-1-yuvq.onrender.com/api/getcart?uname=${udata.username}`,{
                 withCredentials:true
             })
             if(apiresp.data.success===1)
@@ -64,7 +64,7 @@ function ShowCart() {
         {
             if(choice===true)
             {
-                const apiresp = await axios.delete(`${process.env.REACT_APP_API_URL}/api/deletecartitem/${id}`,{
+                const apiresp = await axios.delete(`https://projbackend-1-yuvq.onrender.com/api/deletecartitem/${id}`,{
                     withCredentials:true
                 })
                 if(apiresp.data.success===1)
@@ -124,7 +124,7 @@ function ShowCart() {
                                     {
                                         cdata.map((data,i)=>
                                             <tr key={i}>
-                                                <td><img src={`${process.env.REACT_APP_API_URL}/uploads/${data.picname}`} height='150'/></td>
+                                                <td><img src={`https://projbackend-1-yuvq.onrender.com/uploads/${data.picname}`} height='150'/></td>
                                                 <td>{data.prodname}</td>
                                                 <td>{data.rate}</td>
                                                 <td>{data.qty}</td>

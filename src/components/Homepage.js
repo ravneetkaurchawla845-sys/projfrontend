@@ -61,7 +61,7 @@ function Homepage() {
               flexDirection: "column",alignItems: "center",justifyContent: "center", textDecoration: "none",
             }}
           >
-            <img  alt={data.prodname} src={`${process.env.REACT_APP_API_URL}/uploads/${data.picname}`}
+            <img  alt={data.prodname} src={`https://projbackend-1-yuvq.onrender.com/uploads/${data.picname}`}
               style={{ width: "100%", height: "180px", objectFit: "contain",
               }}
             />

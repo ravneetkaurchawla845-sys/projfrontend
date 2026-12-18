@@ -11,7 +11,7 @@ function SearchResults() {
 
     async function searchproducts() {
         try {
-            const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/searchproducts?s=${encodeURIComponent(squery)}`)
+            const apiresp = await axios.get(`https://projbackend-1-yuvq.onrender.com/api/searchproducts?s=${encodeURIComponent(squery)}`)
             if (apiresp.data.success=== 1) 
             {
               setpdata(apiresp.data.pdata)

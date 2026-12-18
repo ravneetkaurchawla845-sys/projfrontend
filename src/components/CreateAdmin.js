@@ -12,7 +12,7 @@ function CreateAdmin() {
 
         try {
             const res = await axios.post(
-                `${process.env.REACT_APP_API_URL}/createadmin`,
+                "https://projbackend-1-yuvq.onrender.com/api/createadmin",
                 {
                     name: pname,
                     phone: phone,

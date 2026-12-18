@@ -12,7 +12,7 @@ function OrderItems() {
     {
         try 
         {
-            const apiresp = await axios.get(`${process.env.REACT_APP_API_URL}/api/getorderitems?orderid=${oid}`,
+            const apiresp = await axios.get(`https://projbackend-1-yuvq.onrender.com/api/getorderitems?orderid=${oid}`,
                 {
                     withCredentials:true
                 }
@@ -70,7 +70,7 @@ function OrderItems() {
                                     {
                                         odata.map((data,i)=>
                                             <tr key={i}>
-                                                <td><img src={`${process.env.REACT_APP_API_URL}/uploads/${data.picname}`} 
+                                                <td><img src={`https://projbackend-1-yuvq.onrender.com/uploads/${data.picname}`} 
                                                 height='150'
                                                 alt={data.prodname}
                                                 /></td>

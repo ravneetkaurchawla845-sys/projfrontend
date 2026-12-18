@@ -23,7 +23,7 @@ function Checkout() {
         var apidata = {uname:udata.username,addr,billamt:sessionStorage.getItem("tbill"),pmode}
         try 
         {
-            const apiresp = await axios.post(`${process.env.REACT_APP_API_URL}/api/saveorder`, apidata,{
+            const apiresp = await axios.post("https://projbackend-1-yuvq.onrender.com/api/saveorder", apidata,{
                 withCredentials:true,
             });
             if(apiresp.data.success===1)

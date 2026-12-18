@@ -17,7 +17,7 @@ function ForgotPassword() {
 
         try {
             const apiresp = await axios.get(
-                `${process.env.REACT_APP_API_URL}/api/forgotpassword?uname=${encodeURIComponent(em.trim())}`
+                `https://projbackend-1-yuvq.onrender.com/api/forgotpassword?uname=${encodeURIComponent(em.trim())}`
             );
 
             console.log("Forgot Password API Response:", apiresp.data);

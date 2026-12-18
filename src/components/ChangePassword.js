@@ -18,7 +18,7 @@ function ChangePassword() {
             var apidata = {uname:udata.username,currpass:currp,newpass:newp}
             try 
             {
-                const apiresp = await axios.put(`${process.env.REACT_APP_API_URL}/api/changepassword`, apidata,{
+                const apiresp = await axios.put("https://projbackend-1-yuvq.onrender.com/api/changepassword", apidata,{
                     withCredentials:true
                 });
                 console.log(apiresp.data)
