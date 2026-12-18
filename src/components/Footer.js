@@ -5,7 +5,7 @@ function Footer()
 {
 	const[categories,setcategories]=useState([]);
 	useEffect(() => {
-    axios.get("http://localhost:9000/api/getallcat")
+    axios.get("http://projbackend-1-yuvq.onrender.com/api/getallcat")
         .then((res) => {
             console.log("Category response:", res.data);
 

@@ -25,7 +25,7 @@ function FetchWeather() {
             setwininfo(null);
 
             const apiresp = await axios.get(
-                `http://localhost:9000/api/weather/${encodeURIComponent(city.trim())}`,
+                `http://projbackend-1-yuvq.onrender.com/api/weather/${encodeURIComponent(city.trim())}`,
                 {
                     withCredentials: true
                 }
