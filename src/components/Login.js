@@ -21,7 +21,7 @@ function Login() {
             var apidata = {uname,pass,gtoken}
         try 
         {
-            const apiresp = await axios.post("http://projbackend-1-yuvq.onrender.com/api/login", {
+            const apiresp = await axios.post("https://projbackend-1-yuvq.onrender.com/api/login", {
                 uname:uname,
                 pass:pass,
                 gtoken:gtoken

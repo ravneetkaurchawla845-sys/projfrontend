@@ -14,7 +14,7 @@ function Homepage() {
     async function fetchfeaturedproducts()
     {
         try {
-            const apiresp = await axios.get("http://projbackend-1-yuvq.onrender.com/api/getfeatprods")
+            const apiresp = await axios.get("https://projbackend-1-yuvq.onrender.com/api/getfeatprods")
             if (apiresp.data.success === 1) 
             {
                 setpdata(apiresp.data.prodsdata || []);
